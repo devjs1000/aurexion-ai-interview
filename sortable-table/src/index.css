@@ -1,0 +1,29 @@
+.table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.search {
+  border: 1px solid black;
+  padding: 10px;
+  width: 50%;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.sort {
+  cursor: pointer;
+  user-select: none;
+}
+
+.sort:hover {
+  background-color: #f0f0f0;
+}
+
+.sort-up::after {
+  content: " ▲";
+}
+
+.sort-down::after {
+  content: " ▼";
+}
