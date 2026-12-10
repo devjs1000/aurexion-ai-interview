@@ -54,6 +54,7 @@ app.post("/tasks", (req, res, next) => {
 
 app.get("/tasks", (req, res, next) => {
   try {
+    // throw new Error("test");
     res.status(200).json(tasks);
   } catch (error) {
     next(error);
