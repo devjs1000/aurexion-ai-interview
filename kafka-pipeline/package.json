@@ -1,0 +1,13 @@
+{
+  "name": "kafka-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "inventory": "node src/inventory-consumer.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "pg": "^8.23.1"
+  }
+}
